@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!--Cargar los assets/recursos-->
+    <link rel="stylesheet" href="./recursos/css/styles.css" />
+    <script src="./recursos/js/main.js"></script>
+    <link rel="icon" href="./recursos/img/icon-translate.png" />
+
+    <title>Chat de Traducciones</title>
+</head>
+<body>
+    <header class="header-chat">
+    <img class="header-icon" src="./recursos/img/icon-translate.png" />
+    <h1 class="header-title">CHAT DE TRADUCCIONES</h1>
+    </header>
+
+    <section class="chat">
+    <div class="chat-messages">
+        <!--Cargar los mensajes-->
+    </div>
+
+    <div class="chat-input-group">
+        <input
+        type="text"
+        id="inputText"
+        class="chat-input"
+        placeholder="¿Qué deseas traducir ahora?"
+        />
+
+        <div class="chat-inputs">
+        <select class="chat-select" id="targetLang">
+            <option value="ingles">Inglés</option>
+            <option value="español">Español</option>
+            <option value="aleman">Aleman</option>
+            <option value="frances">Frances</option>
+            <option value="italiano">Italiano</option>
+            <option value="chino">Chino</option>
+        </select>
+
+        <button class="chat-button" id="translateButton">Traducir</button>
+        </div>
+    </div>
+    </section>
+</body>
+</html>
